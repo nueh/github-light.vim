@@ -9,13 +9,13 @@ comes as close as I could take it.
 ## Install
 
 ```vim
-Plug 'romgrk/github-light.vim'
+Plug 'nueh/github-light.vim'
 ```
 
 ### Lightline configuration
 
 ```vim
-let g:Lightline.colorscheme = 'github_light'
+let g:lightline = {'colorscheme': 'github_light'}
 ```
 
 If you want a more traditional lightline look let the following.
