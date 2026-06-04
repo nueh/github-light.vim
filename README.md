@@ -12,7 +12,7 @@ comes as close as I could take it.
 Plug 'nueh/github-light.vim'
 ```
 
-### Lightline configuration
+### [Lightline](https://github.com/itchyny/lightline.vim/) configuration
 
 ```vim
 let g:lightline = {'colorscheme': 'github_light'}
