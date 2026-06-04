@@ -155,8 +155,8 @@ call s:_('EndOfBuffer',      theme.fg_widget, theme.bg)
 call s:_('NormalPopup',      theme.fg,        theme.bg_subtle)
 call s:_('NormalPopover',    theme.fg,        theme.bg_popover)
 
-call s:_('Cursor',           '', theme.base,  'reverse')
-call s:_('SecondaryCursor',  '', theme.bg_hl, 'NONE')
+"call s:_('Cursor',           '', theme.base,  'reverse')
+"call s:_('SecondaryCursor',  '', theme.bg_hl, 'NONE')
 
 call s:_('CursorLine',       '',              theme.bg_verysubtle)
 call s:_('CursorColumn',     '',              theme.bg_verysubtle)
